@@ -1,4 +1,4 @@
-# 🛡️ AI-Powered Network Intrusion Detection System
+# 🛡️ AI-Powered Cyber Threat Detection System
 
 > An intelligent, machine-learning-based defensive cybersecurity platform for detecting, classifying, analyzing, and visualizing suspicious network activity.
 
@@ -55,11 +55,11 @@
 
 # 🚀 Overview
 
-**AI-Powered Network Intrusion Detection System (AI-NIDS)** is a defensive cybersecurity application that combines **Artificial Intelligence, Machine Learning, network traffic analysis, and a Security Operations Center (SOC)-style web dashboard**.
+** AI-Powered Cyber Threat Detection System** is a defensive cybersecurity application that combines **Artificial Intelligence, Machine Learning, network traffic analysis, and a Security Operations Center (SOC)-style web dashboard**.
 
 Traditional intrusion detection systems often rely heavily on predefined signatures and manually configured rules. These approaches can be useful for known threats but may have difficulty identifying previously unseen or changing traffic patterns.
 
-AI-NIDS approaches the problem using machine learning.
+ AI-Powered Cyber Threat Detection System approaches the problem using machine learning.
 
 The system analyzes network traffic, extracts meaningful network-flow characteristics, and provides a machine-learning prediction about whether the traffic appears normal or suspicious.
 
