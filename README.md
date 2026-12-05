@@ -94,7 +94,7 @@ A security analyst may need to determine:
 * How confident is the detection?
 * Which network characteristics contributed to the prediction?
 
-A system that automatically analyzes traffic and highlights potentially malicious patterns can help reduce the amount of manual analysis required.
+A system that  automatically analyzes traffic and highlights potentially malicious patterns can help reduce the amount of manual analysis required.
 
 Therefore, this project aims to develop an AI-powered network intrusion detection platform capable of analyzing network-flow information and presenting potential security events in an understandable dashboard.
 
